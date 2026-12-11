@@ -1,0 +1,21 @@
+@import url('fonts.css');
+
+body {
+    font-family:
+        "Nohemi", "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    color: black;
+    line-height: 0.9em;
+}
+
+.top {
+    display: flex;
+    place-content: center;
+    place-items: center;
+    column-gap: 15rem;
+}
+
+.title{
+    flex-basis: 25em;    
+}
+
+
